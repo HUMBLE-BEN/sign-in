@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In and Sign Up Form</title>
+    <link rel="stylesheet" href="login.css">
+    <script src="https://kit.fontawesome.com/6d01c2d98b.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="form-box">
+            <h1 id="title">Sign In</h1>
+            <form>
+                <div class="input-group">
+                    <div class="input-field"id="nameField">
+                        <i class="fa-solid fa-user"></i>
+                        <input type="text" placeholder="Name">
+                    </div>
+
+                    <div class="input-field">
+                        <i class="fa-solid fa-envelope"></i>
+                        <input type="email" placeholder="Email">
+                    </div>
+
+                    <div class="input-field">
+                        <i class="fa-solid fa-lock"></i>
+                        <input type="password" placeholder="Password">
+                    </div>
+
+                    <p>Lost password <a href="#">Click here</a></p>
+
+                    
+                </div>
+                <div class="btn-field">
+                    <button type="button" id="signupBtn">Sign Up</button>
+                    <button type="button" id="signinBtn" class="disabled">Sign In</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    <script>
+    let title = document.getElementById("title");
+    let nameField = document.getElementById("nameField");
+    let signupBtn = document.getElementById("signupBtn");
+    let signinBtn = document.getElementById("signinBtn");
+    
+    signinBtn.onclick = function(){
+        nameField.style.maxHeight = "0";
+        title.textContent = "Sign in";
+        signupBtn.classList.add("disabled");
+        signinBtn.classList.remove("disabled");
+    }
+    signupBtn.onclick = function(){
+        nameField.style.maxHeight = "60px";
+        title.textContent = "Sign up";
+        signupBtn.classList.add("disabled");
+        signinBtn.classList.remove("disabled");
+    }
+    </script>
+</body>
+</html>
